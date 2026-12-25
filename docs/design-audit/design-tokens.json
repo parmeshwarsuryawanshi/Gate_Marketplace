@@ -1,0 +1,2838 @@
+{
+  "_meta": {
+    "auditDate": "2026-12-04",
+    "filesScanned": 171,
+    "routesCount": 49,
+    "componentsCount": 67,
+    "uniqueHexValuesFound": 226,
+    "uniqueTailwindColorUtilitiesFound": 708,
+    "tailwindConfigFile": "NOT FOUND (Tailwind CSS v4.3.3 via app/globals.css @theme inline)"
+  },
+  "cssVariables": {
+    "definedIn": "app/globals.css",
+    "rootTokens": {
+      "--primary": "#E23744",
+      "--primary-hover": "#CB202D",
+      "--primary-dark": "#B81D2A",
+      "--primary-light": "#FEF2F2",
+      "--primary-subtle": "#FFF5F5",
+      "--royal-midnight": "#0F172A",
+      "--zomato-red": "#E23744",
+      "--zomato-red-hover": "#CB202D",
+      "--zomato-red-dark": "#B81D2A",
+      "--slate-canvas": "#FCF7EF",
+      "--slate-border": "#ECE5D8",
+      "--bg-app": "#FCF7EF",
+      "--surface": "#FFFFFF",
+      "--surface-cream": "#FCF7EF",
+      "--surface-sand": "#F5EFE4",
+      "--surface-hover": "#FAF5EC",
+      "--border": "#ECE5D8",
+      "--border-subtle": "#F3ECE0",
+      "--text-main": "#0F172A",
+      "--text-muted": "#57534E",
+      "--text-light": "#94A3B8",
+      "--marigold": "#F59E0B",
+      "--pine": "#059669",
+      "--pine-soft": "#ECFDF5",
+      "--paper": "#FCF7EF",
+      "--ink": "#0F172A",
+      "--muted": "#57534E",
+      "--line": "#ECE5D8",
+      "--card": "#FFFFFF",
+      "--clay": "#E23744",
+      "--olive": "#0F172A",
+      "--night": "#0F172A"
+    },
+    "tailwindThemeInlineMapped": [
+      "--color-primary",
+      "--color-primary-hover",
+      "--color-primary-dark",
+      "--color-primary-light",
+      "--color-primary-subtle",
+      "--color-midnight",
+      "--color-red"
+    ],
+    "unmappedBrokenTailwindUtilityTokens": [
+      "paper (text-paper/bg-paper)",
+      "ink (bg-ink/text-ink/border-ink)",
+      "muted (text-muted)",
+      "line (border-line)",
+      "card (bg-card)",
+      "pine (text-pine/bg-pine)",
+      "pine-soft (bg-pine-soft)",
+      "marigold (bg-marigold)",
+      "clay (text-clay)"
+    ]
+  },
+  "colors": {
+    "byRole": {
+      "brand": [
+        {
+          "hex": "#E23744",
+          "count": 1406,
+          "fileCount": 96,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/account/page.tsx",
+            "app/admin/page.tsx",
+            "app/catalogue/[slug]/page.tsx",
+            "app/crm/customers/page.tsx",
+            "app/crm/leads/page.tsx"
+          ]
+        },
+        {
+          "hex": "#CB202D",
+          "count": 123,
+          "fileCount": 43,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/admin/page.tsx",
+            "app/events/[slug]/admin/page.tsx",
+            "app/events/[slug]/checkin/page.tsx",
+            "app/events/[slug]/page.tsx",
+            "app/events/[slug]/stalls/manage/page.tsx"
+          ]
+        },
+        {
+          "hex": "#B81D2A",
+          "count": 2,
+          "fileCount": 1,
+          "status": "ONE-OFF",
+          "sampleFiles": [
+            "app/globals.css"
+          ]
+        },
+        {
+          "hex": "#C81E2B",
+          "count": 57,
+          "fileCount": 17,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/admin/page.tsx",
+            "app/events/[slug]/scan/page.tsx",
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/events/[slug]/stalls/page.tsx",
+            "app/host/new/page.tsx"
+          ]
+        },
+        {
+          "hex": "#FFF0F1",
+          "count": 56,
+          "fileCount": 15,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/scan/page.tsx",
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/events/[slug]/stalls/page.tsx",
+            "app/host/new/page.tsx",
+            "app/host/page.tsx"
+          ]
+        },
+        {
+          "hex": "#FEF2F2",
+          "count": 22,
+          "fileCount": 7,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "app/shops/[slug]/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx",
+            "components/builder/studio-customizer.tsx"
+          ]
+        },
+        {
+          "hex": "#FFF5F5",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#F59E0B",
+          "count": 25,
+          "fileCount": 14,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/globals.css",
+            "app/host/new/page.tsx",
+            "app/icon.svg",
+            "app/marketplace/page.tsx"
+          ]
+        },
+        {
+          "hex": "#D97706",
+          "count": 25,
+          "fileCount": 13,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/host/new/page.tsx",
+            "app/marketplace/page.tsx",
+            "app/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx"
+          ]
+        }
+      ],
+      "surface": [
+        {
+          "hex": "#FFFFFF",
+          "count": 123,
+          "fileCount": 21,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/page.tsx",
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/globals.css",
+            "app/icon.svg",
+            "app/shops/[slug]/page.tsx"
+          ]
+        },
+        {
+          "hex": "#FCF7EF",
+          "count": 25,
+          "fileCount": 12,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/events/[slug]/stalls/page.tsx",
+            "app/globals.css",
+            "app/host/new/page.tsx",
+            "app/host/[slug]/page.tsx"
+          ]
+        },
+        {
+          "hex": "#F5EFE4",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#FAF5EC",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#F8FAFC",
+          "count": 40,
+          "fileCount": 16,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/admin/page.tsx",
+            "app/events/[slug]/checkin/page.tsx",
+            "app/events/[slug]/scan/page.tsx",
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/marketplace/page.tsx"
+          ]
+        },
+        {
+          "hex": "#F8F8F8",
+          "count": 74,
+          "fileCount": 10,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/catalogue/[slug]/page.tsx",
+            "app/shops/[slug]/page.tsx",
+            "app/store/[slug]/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/brand-kit-modal.tsx"
+          ]
+        },
+        {
+          "hex": "#FFFAF4",
+          "count": 21,
+          "fileCount": 5,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/shops/[slug]/page.tsx",
+            "app/websites/page.tsx",
+            "components/brand-kit-modal.tsx",
+            "components/builder/studio-wizard.tsx",
+            "components/platform-desk.tsx"
+          ]
+        },
+        {
+          "hex": "#FFFDF8",
+          "count": 4,
+          "fileCount": 2,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/support/page.tsx",
+            "components/host-revenue.tsx"
+          ]
+        }
+      ],
+      "border": [
+        {
+          "hex": "#ECE5D8",
+          "count": 31,
+          "fileCount": 12,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "app/events/[slug]/stalls/page.tsx",
+            "app/globals.css",
+            "app/host/new/page.tsx",
+            "app/host/[slug]/page.tsx"
+          ]
+        },
+        {
+          "hex": "#E2E8F0",
+          "count": 108,
+          "fileCount": 14,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/sell/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx",
+            "components/builder/section-wrapper.tsx",
+            "components/cad-elevation-view.tsx"
+          ]
+        },
+        {
+          "hex": "#E4E4E7",
+          "count": 181,
+          "fileCount": 12,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/catalogue/[slug]/page.tsx",
+            "app/shops/[slug]/page.tsx",
+            "app/store/[slug]/page.tsx",
+            "components/brand-kit-modal.tsx",
+            "components/builder/nested-block-renderer.tsx"
+          ]
+        },
+        {
+          "hex": "#F3ECE0",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#E4D8C8",
+          "count": 17,
+          "fileCount": 3,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/shops/[slug]/page.tsx",
+            "app/websites/page.tsx",
+            "components/platform-desk.tsx"
+          ]
+        },
+        {
+          "hex": "#CBD5E1",
+          "count": 14,
+          "fileCount": 9,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "app/marketplace/page.tsx",
+            "app/page.tsx",
+            "components/builder/section-registry.tsx",
+            "components/cad-elevation-view.tsx"
+          ]
+        }
+      ],
+      "text": [
+        {
+          "hex": "#0F172A",
+          "count": 211,
+          "fileCount": 24,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "app/inventory/page.tsx",
+            "app/marketing/social/page.tsx",
+            "app/marketplace/page.tsx",
+            "app/page.tsx"
+          ]
+        },
+        {
+          "hex": "#1C1C1C",
+          "count": 245,
+          "fileCount": 15,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/catalogue/[slug]/page.tsx",
+            "app/events/[slug]/page.tsx",
+            "app/login/page.tsx",
+            "app/shops/[slug]/page.tsx",
+            "app/store/[slug]/page.tsx"
+          ]
+        },
+        {
+          "hex": "#18181B",
+          "count": 19,
+          "fileCount": 8,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/nested-element-inspector.tsx",
+            "components/builder/section-registry.tsx",
+            "components/builder/studio-customizer.tsx"
+          ]
+        },
+        {
+          "hex": "#1E293B",
+          "count": 18,
+          "fileCount": 9,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "components/banner-studio/banner-studio.tsx",
+            "components/brand-kit-modal.tsx",
+            "components/builder/studio-wizard.tsx",
+            "components/cad-elevation-view.tsx"
+          ]
+        },
+        {
+          "hex": "#334155",
+          "count": 17,
+          "fileCount": 7,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx",
+            "components/builder/studio-wizard.tsx",
+            "components/cad-elevation-view.tsx",
+            "components/cad-floor-planner.tsx"
+          ]
+        },
+        {
+          "hex": "#475569",
+          "count": 18,
+          "fileCount": 8,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx",
+            "components/cad-elevation-view.tsx",
+            "components/cad-floor-planner.tsx",
+            "components/cad-section-view.tsx"
+          ]
+        },
+        {
+          "hex": "#52525B",
+          "count": 111,
+          "fileCount": 8,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/catalogue/[slug]/page.tsx",
+            "app/shops/[slug]/page.tsx",
+            "app/store/[slug]/page.tsx",
+            "components/brand-kit-modal.tsx",
+            "components/builder/studio-customizer.tsx"
+          ]
+        },
+        {
+          "hex": "#57534E",
+          "count": 2,
+          "fileCount": 1,
+          "status": "ONE-OFF",
+          "sampleFiles": [
+            "app/globals.css"
+          ]
+        },
+        {
+          "hex": "#64748B",
+          "count": 135,
+          "fileCount": 19,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "app/marketplace/page.tsx",
+            "app/page.tsx",
+            "app/sell/page.tsx",
+            "components/banner-studio/banner-studio.tsx"
+          ]
+        },
+        {
+          "hex": "#696969",
+          "count": 23,
+          "fileCount": 8,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/account/page.tsx",
+            "app/hosts/[id]/page.tsx",
+            "app/orders/page.tsx",
+            "app/reports/page.tsx",
+            "app/signup/page.tsx"
+          ]
+        },
+        {
+          "hex": "#71717A",
+          "count": 140,
+          "fileCount": 12,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/catalogue/[slug]/page.tsx",
+            "app/shops/[slug]/page.tsx",
+            "app/signup/page.tsx",
+            "app/store/[slug]/page.tsx",
+            "app/websites/page.tsx"
+          ]
+        },
+        {
+          "hex": "#94A3B8",
+          "count": 20,
+          "fileCount": 11,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "app/marketplace/page.tsx",
+            "app/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx"
+          ]
+        }
+      ],
+      "status_and_semantic": [
+        {
+          "hex": "#059669",
+          "count": 39,
+          "fileCount": 13,
+          "status": "CONSISTENT",
+          "sampleFiles": [
+            "app/globals.css",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/nested-element-inspector.tsx",
+            "components/builder/section-registry.tsx",
+            "components/builder/studio-customizer.tsx"
+          ]
+        },
+        {
+          "hex": "#ECFDF5",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#10B981",
+          "count": 13,
+          "fileCount": 5,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "components/builder/section-registry.tsx",
+            "components/event-planner/layout-canvas-2d.tsx",
+            "components/event-planner/stalls-roster-view.tsx",
+            "components/gate-access-scanner.tsx",
+            "lib/event-planner/website-sync.ts"
+          ]
+        },
+        {
+          "hex": "#25D366",
+          "count": 18,
+          "fileCount": 7,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/catalogue/[slug]/page.tsx",
+            "app/host/[slug]/page.tsx",
+            "app/shops/[slug]/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "components/builder/section-registry.tsx"
+          ]
+        }
+      ],
+      "dark_and_preset_accents": [
+        {
+          "hex": "#241C16",
+          "count": 23,
+          "fileCount": 1,
+          "status": "ONE-OFF",
+          "sampleFiles": [
+            "lib/builder/presets.ts"
+          ]
+        },
+        {
+          "hex": "#070B14",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#111827",
+          "count": 0,
+          "fileCount": 0,
+          "status": "ONE-OFF",
+          "sampleFiles": []
+        },
+        {
+          "hex": "#000000",
+          "count": 5,
+          "fileCount": 3,
+          "status": "INCONSISTENT",
+          "sampleFiles": [
+            "app/events/[slug]/stalls/manage/page.tsx",
+            "components/banner-studio/banner-studio.tsx",
+            "lib/event-planner/qr-code.tsx"
+          ]
+        }
+      ]
+    },
+    "topTailwindColorClasses": [
+      {
+        "utility": "bg-white",
+        "count": 1173,
+        "fileCount": 85,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[10px]",
+        "count": 861,
+        "fileCount": 72,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-white",
+        "count": 827,
+        "fileCount": 81,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "border-slate-200",
+        "count": 717,
+        "fileCount": 42,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-slate-900",
+        "count": 681,
+        "fileCount": 40,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[11px]",
+        "count": 583,
+        "fileCount": 72,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "border-zinc-200",
+        "count": 555,
+        "fileCount": 41,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-slate-500",
+        "count": 551,
+        "fileCount": 40,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[#E23744]",
+        "count": 525,
+        "fileCount": 72,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-zinc-900",
+        "count": 424,
+        "fileCount": 41,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-slate-700",
+        "count": 420,
+        "fileCount": 40,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-zinc-500",
+        "count": 396,
+        "fileCount": 40,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-[#E23744]",
+        "count": 375,
+        "fileCount": 70,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-slate-600",
+        "count": 342,
+        "fileCount": 36,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "border-[#E23744]",
+        "count": 303,
+        "fileCount": 51,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-zinc-700",
+        "count": 285,
+        "fileCount": 38,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-zinc-600",
+        "count": 252,
+        "fileCount": 33,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-slate-50",
+        "count": 250,
+        "fileCount": 40,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-slate-100",
+        "count": 241,
+        "fileCount": 41,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-slate-400",
+        "count": 226,
+        "fileCount": 37,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-zinc-400",
+        "count": 194,
+        "fileCount": 32,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-emerald-700",
+        "count": 192,
+        "fileCount": 59,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-zinc-50",
+        "count": 187,
+        "fileCount": 37,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "border-[#E4E4E7]",
+        "count": 175,
+        "fileCount": 10,
+        "status": "INCONSISTENT"
+      },
+      {
+        "utility": "bg-zinc-100",
+        "count": 166,
+        "fileCount": 38,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "border-slate-300",
+        "count": 161,
+        "fileCount": 24,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[#1C1C1C]",
+        "count": 159,
+        "fileCount": 12,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[9px]",
+        "count": 158,
+        "fileCount": 24,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-zinc-900",
+        "count": 150,
+        "fileCount": 25,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-emerald-50",
+        "count": 144,
+        "fileCount": 57,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-slate-800",
+        "count": 144,
+        "fileCount": 28,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[#71717A]",
+        "count": 139,
+        "fileCount": 12,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-zinc-800",
+        "count": 134,
+        "fileCount": 30,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[#0F172A]",
+        "count": 130,
+        "fileCount": 12,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[#64748B]",
+        "count": 116,
+        "fileCount": 7,
+        "status": "INCONSISTENT"
+      },
+      {
+        "utility": "text-emerald-600",
+        "count": 115,
+        "fileCount": 40,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "text-[#52525B]",
+        "count": 111,
+        "fileCount": 8,
+        "status": "INCONSISTENT"
+      },
+      {
+        "utility": "border-emerald-200",
+        "count": 108,
+        "fileCount": 51,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "bg-[#CB202D]",
+        "count": 102,
+        "fileCount": 34,
+        "status": "CONSISTENT"
+      },
+      {
+        "utility": "border-zinc-100",
+        "count": 101,
+        "fileCount": 29,
+        "status": "CONSISTENT"
+      }
+    ],
+    "rgbaAndHslValues": [
+      {
+        "token": "rgba(148, 163, 184, 0.45)",
+        "count": 3,
+        "fileCount": 2,
+        "sampleFiles": [
+          "components/cad-floor-planner.tsx",
+          "components/event-planner/layout-canvas-2d.tsx"
+        ]
+      },
+      {
+        "token": "rgba(148,163,184,0.16)",
+        "count": 2,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/cad-floor-planner.tsx"
+        ]
+      },
+      {
+        "token": "rgba(148, 163, 184, 0.2)",
+        "count": 2,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/event-planner/public-interactive-map.tsx"
+        ]
+      },
+      {
+        "token": "rgba(99, 102, 241, 0.3)",
+        "count": 2,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/event-planner/public-interactive-map.tsx"
+        ]
+      },
+      {
+        "token": "rgba(0,0,0,0.6)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/banner-studio/banner-studio.tsx"
+        ]
+      },
+      {
+        "token": "rgba(0, 0, 0, 0.4)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/banner-studio/banner-studio.tsx"
+        ]
+      },
+      {
+        "token": "rgba(226, 55, 68, 0.6)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/banner-studio/banner-studio.tsx"
+        ]
+      },
+      {
+        "token": "rgba(0, 0, 0, 0.5)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/banner-studio/banner-studio.tsx"
+        ]
+      },
+      {
+        "token": "rgba(37, 211, 102, 0.5)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/banner-studio/banner-studio.tsx"
+        ]
+      },
+      {
+        "token": "rgba(0,0,0,0.3)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/banner-studio/banner-studio.tsx"
+        ]
+      },
+      {
+        "token": "rgba(15, 23, 42, 0.08)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/builder/nested-block-renderer.tsx"
+        ]
+      },
+      {
+        "token": "rgba(15, 23, 42, 0.12)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/builder/nested-block-renderer.tsx"
+        ]
+      },
+      {
+        "token": "rgba(15, 23, 42, 0.16)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/builder/nested-block-renderer.tsx"
+        ]
+      },
+      {
+        "token": "rgba(15, 23, 42, 0.22)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/builder/nested-block-renderer.tsx"
+        ]
+      },
+      {
+        "token": "rgba(255,255,255,0.08)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/builder/section-registry.tsx"
+        ]
+      },
+      {
+        "token": "rgba(238, 242, 255, 0.96)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/cad-floor-planner.tsx"
+        ]
+      },
+      {
+        "token": "rgba(254, 242, 242, 0.98)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/cad-floor-planner.tsx"
+        ]
+      },
+      {
+        "token": "rgba(255, 255, 255, 0.97)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/cad-floor-planner.tsx"
+        ]
+      },
+      {
+        "token": "rgba(203, 213, 225, 0.45)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/event-planner/layout-canvas-2d.tsx"
+        ]
+      },
+      {
+        "token": "rgba(255,255,255,0.4)",
+        "count": 1,
+        "fileCount": 1,
+        "sampleFiles": [
+          "components/event-planner/layout-canvas-2d.tsx"
+        ]
+      }
+    ]
+  },
+  "typography": {
+    "loadedFonts": {
+      "nextFontGoogle": [
+        {
+          "family": "Outfit",
+          "variable": "--font-outfit",
+          "file": "app/layout.tsx"
+        }
+      ],
+      "googleFontsCssImport": [
+        {
+          "family": "Bebas Neue",
+          "file": "app/globals.css:1"
+        },
+        {
+          "family": "Caveat",
+          "weights": [
+            600
+          ],
+          "file": "app/globals.css:1"
+        },
+        {
+          "family": "Montserrat",
+          "weights": [
+            400,
+            600,
+            700,
+            800
+          ],
+          "file": "app/globals.css:1"
+        },
+        {
+          "family": "Oswald",
+          "weights": [
+            500,
+            700
+          ],
+          "file": "app/globals.css:1"
+        },
+        {
+          "family": "Playfair Display",
+          "weights": [
+            600,
+            800
+          ],
+          "italic": true,
+          "file": "app/globals.css:1"
+        }
+      ],
+      "devanagariFontLoaded": "NOT FOUND (referenced in body font-family stack as 'Noto Sans Devanagari', but not imported via next/font or Google Fonts @import)"
+    },
+    "fontClasses": [
+      {
+        "token": "font-mono",
+        "count": 484,
+        "fileCount": 60,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "font-display",
+        "count": 143,
+        "fileCount": 31,
+        "sampleFiles": [
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/globals.css",
+          "app/host/profile/page.tsx"
+        ]
+      },
+      {
+        "token": "font-sans",
+        "count": 29,
+        "fileCount": 22,
+        "sampleFiles": [
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx"
+        ]
+      },
+      {
+        "token": "font-serif",
+        "count": 11,
+        "fileCount": 3,
+        "sampleFiles": [
+          "app/page.tsx",
+          "components/builder/section-registry.tsx",
+          "components/builder/studio-customizer.tsx"
+        ]
+      }
+    ],
+    "fontSizes": [
+      {
+        "token": "text-xs",
+        "count": 2604,
+        "fileCount": 101,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx"
+        ]
+      },
+      {
+        "token": "text-sm",
+        "count": 551,
+        "fileCount": 91,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx"
+        ]
+      },
+      {
+        "token": "text-base",
+        "count": 177,
+        "fileCount": 52,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "text-2xl",
+        "count": 162,
+        "fileCount": 52,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx"
+        ]
+      },
+      {
+        "token": "text-xl",
+        "count": 105,
+        "fileCount": 44,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/page.tsx"
+        ]
+      },
+      {
+        "token": "text-3xl",
+        "count": 87,
+        "fileCount": 33,
+        "sampleFiles": [
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx"
+        ]
+      },
+      {
+        "token": "text-lg",
+        "count": 78,
+        "fileCount": 36,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/scan/page.tsx",
+          "app/events/[slug]/stalls/page.tsx"
+        ]
+      },
+      {
+        "token": "text-5xl",
+        "count": 17,
+        "fileCount": 15,
+        "sampleFiles": [
+          "app/bookings/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/host/profile/page.tsx",
+          "app/hosts/page.tsx"
+        ]
+      },
+      {
+        "token": "text-4xl",
+        "count": 16,
+        "fileCount": 11,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/hosts/[id]/page.tsx",
+          "app/page.tsx"
+        ]
+      },
+      {
+        "token": "text-6xl",
+        "count": 2,
+        "fileCount": 2,
+        "sampleFiles": [
+          "components/builder/section-registry.tsx",
+          "components/builder/studio-customizer.tsx"
+        ]
+      }
+    ],
+    "fontWeights": [
+      {
+        "token": "font-bold",
+        "count": 2764,
+        "fileCount": 86,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "font-semibold",
+        "count": 856,
+        "fileCount": 83,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/manage/page.tsx"
+        ]
+      },
+      {
+        "token": "font-medium",
+        "count": 297,
+        "fileCount": 63,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/entertainment/page.tsx"
+        ]
+      },
+      {
+        "token": "font-black",
+        "count": 288,
+        "fileCount": 44,
+        "sampleFiles": [
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx"
+        ]
+      },
+      {
+        "token": "font-extrabold",
+        "count": 177,
+        "fileCount": 42,
+        "sampleFiles": [
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/tickets/page.tsx"
+        ]
+      },
+      {
+        "token": "font-normal",
+        "count": 36,
+        "fileCount": 17,
+        "sampleFiles": [
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx",
+          "app/events/[slug]/stalls/page.tsx",
+          "app/events/[slug]/tickets/page.tsx"
+        ]
+      }
+    ],
+    "lineHeights": [
+      {
+        "token": "leading-relaxed",
+        "count": 76,
+        "fileCount": 26,
+        "sampleFiles": [
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/tickets/page.tsx",
+          "app/host/new/page.tsx"
+        ]
+      },
+      {
+        "token": "leading-none",
+        "count": 35,
+        "fileCount": 20,
+        "sampleFiles": [
+          "app/host/profile/page.tsx",
+          "app/host/[slug]/page.tsx",
+          "app/hosts/page.tsx",
+          "app/hosts/[id]/page.tsx",
+          "app/how-it-works/page.tsx"
+        ]
+      },
+      {
+        "token": "leading-tight",
+        "count": 31,
+        "fileCount": 18,
+        "sampleFiles": [
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/page.tsx",
+          "app/events/[slug]/tickets/page.tsx",
+          "app/host/new/page.tsx"
+        ]
+      },
+      {
+        "token": "leading-6",
+        "count": 28,
+        "fileCount": 15,
+        "sampleFiles": [
+          "app/bookings/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/host/profile/page.tsx",
+          "app/hosts/page.tsx",
+          "app/hosts/[id]/page.tsx"
+        ]
+      },
+      {
+        "token": "leading-snug",
+        "count": 13,
+        "fileCount": 10,
+        "sampleFiles": [
+          "app/events/[slug]/checkin/page.tsx",
+          "app/host/new/page.tsx",
+          "app/marketplace/page.tsx",
+          "app/page.tsx",
+          "app/pos/page.tsx"
+        ]
+      },
+      {
+        "token": "leading-5",
+        "count": 4,
+        "fileCount": 3,
+        "sampleFiles": [
+          "components/book-panel.tsx",
+          "components/pass.tsx",
+          "components/ui.tsx"
+        ]
+      },
+      {
+        "token": "leading-7",
+        "count": 2,
+        "fileCount": 1,
+        "sampleFiles": [
+          "app/how-it-works/page.tsx"
+        ]
+      }
+    ],
+    "letterSpacing": [
+      {
+        "token": "tracking-wider",
+        "count": 320,
+        "fileCount": 67,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "tracking-tight",
+        "count": 52,
+        "fileCount": 33,
+        "sampleFiles": [
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/tickets/page.tsx",
+          "app/host/new/page.tsx",
+          "app/host/page.tsx"
+        ]
+      },
+      {
+        "token": "tracking-widest",
+        "count": 25,
+        "fileCount": 12,
+        "sampleFiles": [
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/stalls/page.tsx",
+          "app/page.tsx",
+          "app/pos/page.tsx",
+          "app/shops/[slug]/page.tsx"
+        ]
+      },
+      {
+        "token": "tracking-wide",
+        "count": 23,
+        "fileCount": 12,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/page.tsx",
+          "components/builder/nested-block-renderer.tsx",
+          "components/builder/section-registry.tsx"
+        ]
+      }
+    ]
+  },
+  "spacing": {
+    "topUtilities": [
+      {
+        "token": "gap-2",
+        "count": 713,
+        "fileCount": 91,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "px-3",
+        "count": 515,
+        "fileCount": 71,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "gap-1.5",
+        "count": 488,
+        "fileCount": 72,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "px-4",
+        "count": 482,
+        "fileCount": 71,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "py-2",
+        "count": 460,
+        "fileCount": 71,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/page.tsx"
+        ]
+      },
+      {
+        "token": "py-1",
+        "count": 435,
+        "fileCount": 64,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "py-1.5",
+        "count": 427,
+        "fileCount": 61,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "py-0.5",
+        "count": 418,
+        "fileCount": 73,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "px-2",
+        "count": 401,
+        "fileCount": 73,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "mt-1",
+        "count": 398,
+        "fileCount": 77,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx"
+        ]
+      },
+      {
+        "token": "gap-3",
+        "count": 357,
+        "fileCount": 86,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx"
+        ]
+      },
+      {
+        "token": "p-4",
+        "count": 330,
+        "fileCount": 79,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx"
+        ]
+      },
+      {
+        "token": "px-2.5",
+        "count": 293,
+        "fileCount": 63,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "mt-0.5",
+        "count": 270,
+        "fileCount": 53,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "gap-1",
+        "count": 270,
+        "fileCount": 50,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "mb-1",
+        "count": 244,
+        "fileCount": 35,
+        "sampleFiles": [
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/stalls/page.tsx",
+          "app/events/[slug]/tickets/page.tsx",
+          "app/finance/page.tsx"
+        ]
+      },
+      {
+        "token": "p-3",
+        "count": 232,
+        "fileCount": 57,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "py-3",
+        "count": 230,
+        "fileCount": 49,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "p-6",
+        "count": 223,
+        "fileCount": 65,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "space-y-4",
+        "count": 202,
+        "fileCount": 60,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "gap-4",
+        "count": 192,
+        "fileCount": 67,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/entertainment/page.tsx"
+        ]
+      },
+      {
+        "token": "space-y-3",
+        "count": 191,
+        "fileCount": 56,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "py-2.5",
+        "count": 182,
+        "fileCount": 45,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx"
+        ]
+      },
+      {
+        "token": "px-6",
+        "count": 177,
+        "fileCount": 41,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx"
+        ]
+      },
+      {
+        "token": "space-y-1",
+        "count": 176,
+        "fileCount": 36,
+        "sampleFiles": [
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx"
+        ]
+      },
+      {
+        "token": "px-1.5",
+        "count": 148,
+        "fileCount": 36,
+        "sampleFiles": [
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/finance/page.tsx",
+          "app/host/new/page.tsx"
+        ]
+      },
+      {
+        "token": "px-5",
+        "count": 139,
+        "fileCount": 57,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/entertainment/page.tsx"
+        ]
+      },
+      {
+        "token": "mt-2",
+        "count": 137,
+        "fileCount": 51,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/entertainment/page.tsx"
+        ]
+      },
+      {
+        "token": "space-y-2",
+        "count": 129,
+        "fileCount": 51,
+        "sampleFiles": [
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx"
+        ]
+      },
+      {
+        "token": "p-5",
+        "count": 128,
+        "fileCount": 45,
+        "sampleFiles": [
+          "app/bookings/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/stalls/page.tsx"
+        ]
+      },
+      {
+        "token": "pt-2",
+        "count": 120,
+        "fileCount": 46,
+        "sampleFiles": [
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx"
+        ]
+      },
+      {
+        "token": "mt-3",
+        "count": 112,
+        "fileCount": 38,
+        "sampleFiles": [
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "mt-4",
+        "count": 110,
+        "fileCount": 43,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx"
+        ]
+      },
+      {
+        "token": "px-3.5",
+        "count": 107,
+        "fileCount": 37,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx"
+        ]
+      },
+      {
+        "token": "p-2.5",
+        "count": 106,
+        "fileCount": 29,
+        "sampleFiles": [
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/events/[slug]/stalls/page.tsx",
+          "app/events/[slug]/tickets/page.tsx"
+        ]
+      }
+    ]
+  },
+  "layout": {
+    "breakpoints": [
+      {
+        "token": "sm:",
+        "count": 674,
+        "fileCount": 79,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx"
+        ]
+      },
+      {
+        "token": "md:",
+        "count": 168,
+        "fileCount": 52,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "lg:",
+        "count": 131,
+        "fileCount": 40,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx"
+        ]
+      },
+      {
+        "token": "xl:",
+        "count": 17,
+        "fileCount": 8,
+        "sampleFiles": [
+          "app/host/new/page.tsx",
+          "app/marketplace/page.tsx",
+          "app/page.tsx",
+          "components/builder/nested-block-renderer.tsx",
+          "components/builder/section-wrapper.tsx"
+        ]
+      },
+      {
+        "token": "2xl:",
+        "count": 3,
+        "fileCount": 1,
+        "sampleFiles": [
+          "app/host/new/page.tsx"
+        ]
+      }
+    ],
+    "maxWidths": [
+      {
+        "token": "max-w-7xl",
+        "count": 54,
+        "fileCount": 23,
+        "sampleFiles": [
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-md",
+        "count": 53,
+        "fileCount": 34,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-6xl",
+        "count": 35,
+        "fileCount": 21,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/tickets/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-2xl",
+        "count": 33,
+        "fileCount": 21,
+        "sampleFiles": [
+          "app/entertainment/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/tickets/page.tsx",
+          "app/host/new/page.tsx",
+          "app/marketplace/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-sm",
+        "count": 26,
+        "fileCount": 25,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/login/page.tsx",
+          "app/marketplace/page.tsx",
+          "app/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-lg",
+        "count": 24,
+        "fileCount": 20,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/stalls/page.tsx",
+          "app/host/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-3xl",
+        "count": 22,
+        "fileCount": 17,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/bookings/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/host/profile/page.tsx",
+          "app/how-it-works/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-xl",
+        "count": 21,
+        "fileCount": 20,
+        "sampleFiles": [
+          "app/events/[slug]/stalls/page.tsx",
+          "app/hosts/page.tsx",
+          "app/hosts/[id]/page.tsx",
+          "app/page.tsx",
+          "app/places/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-4xl",
+        "count": 16,
+        "fileCount": 13,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/events/[slug]/checkin/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/reports/page.tsx",
+          "app/store/[slug]/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-xs",
+        "count": 12,
+        "fileCount": 12,
+        "sampleFiles": [
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/stalls/manage/page.tsx",
+          "app/host/new/page.tsx",
+          "app/host/[slug]/page.tsx",
+          "app/page.tsx"
+        ]
+      },
+      {
+        "token": "max-w-full",
+        "count": 9,
+        "fileCount": 6,
+        "sampleFiles": [
+          "app/shops/[slug]/page.tsx",
+          "components/builder/section-registry.tsx",
+          "components/builder/studio-customizer.tsx",
+          "components/event-planner/public-interactive-map.tsx",
+          "components/gate-access-scanner.tsx"
+        ]
+      },
+      {
+        "token": "max-w-none",
+        "count": 2,
+        "fileCount": 2,
+        "sampleFiles": [
+          "app/receipts/[id]/page.tsx",
+          "components/event-planner/event-plan-print-doc.tsx"
+        ]
+      },
+      {
+        "token": "max-w-5xl",
+        "count": 2,
+        "fileCount": 2,
+        "sampleFiles": [
+          "app/sell/page.tsx",
+          "components/event-planner/event-planner-suite.tsx"
+        ]
+      }
+    ],
+    "gridCols": [
+      {
+        "token": "grid-cols-2",
+        "count": 283,
+        "fileCount": 70,
+        "sampleFiles": [
+          "app/account/page.tsx",
+          "app/admin/page.tsx",
+          "app/bookings/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-1",
+        "count": 119,
+        "fileCount": 47,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx",
+          "app/events/[slug]/checkin/page.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-3",
+        "count": 106,
+        "fileCount": 48,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/map/page.tsx",
+          "app/events/[slug]/page.tsx",
+          "app/events/[slug]/scan/page.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-4",
+        "count": 74,
+        "fileCount": 38,
+        "sampleFiles": [
+          "app/admin/page.tsx",
+          "app/catalogue/[slug]/page.tsx",
+          "app/crm/customers/page.tsx",
+          "app/crm/leads/page.tsx",
+          "app/events/[slug]/admin/page.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-5",
+        "count": 22,
+        "fileCount": 14,
+        "sampleFiles": [
+          "app/catalogue/[slug]/page.tsx",
+          "app/host/new/page.tsx",
+          "app/marketing/social/page.tsx",
+          "app/marketplace/page.tsx",
+          "app/page.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-12",
+        "count": 9,
+        "fileCount": 6,
+        "sampleFiles": [
+          "app/events/[slug]/page.tsx",
+          "app/marketing/social/page.tsx",
+          "app/marketplace/page.tsx",
+          "app/page.tsx",
+          "app/pos/page.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-6",
+        "count": 5,
+        "fileCount": 5,
+        "sampleFiles": [
+          "app/crm/leads/page.tsx",
+          "app/host/new/page.tsx",
+          "app/page.tsx",
+          "components/builder/studio-left-panel.tsx",
+          "components/host-floor-planner.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-8",
+        "count": 2,
+        "fileCount": 2,
+        "sampleFiles": [
+          "components/floor-map.tsx",
+          "components/host-floor-planner.tsx"
+        ]
+      },
+      {
+        "token": "grid-cols-10",
+        "count": 2,
+        "fileCount": 2,
+        "sampleFiles": [
+          "components/floor-map.tsx",
+          "components/host-floor-planner.tsx"
+        ]
+      }
+    ]
+  },
+  "radii": [
+    {
+      "token": "rounded-xl",
+      "count": 1060,
+      "fileCount": 86,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/customers/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/admin/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded-lg",
+      "count": 687,
+      "fileCount": 66,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/customers/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/admin/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded-2xl",
+      "count": 552,
+      "fileCount": 83,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/customers/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/entertainment/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded-full",
+      "count": 505,
+      "fileCount": 84,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/bookings/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/admin/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded",
+      "count": 502,
+      "fileCount": 61,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/customers/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/checkin/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded-3xl",
+      "count": 163,
+      "fileCount": 57,
+      "sampleFiles": [
+        "app/bookings/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/entertainment/page.tsx",
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/checkin/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded-md",
+      "count": 112,
+      "fileCount": 35,
+      "sampleFiles": [
+        "app/catalogue/[slug]/page.tsx",
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx"
+      ]
+    },
+    {
+      "token": "rounded-xs",
+      "count": 30,
+      "fileCount": 3,
+      "sampleFiles": [
+        "components/cad-floor-planner.tsx",
+        "components/cad-section-view.tsx",
+        "components/event-planner/layout-canvas-2d.tsx"
+      ]
+    },
+    {
+      "token": "rounded-bl-xl",
+      "count": 3,
+      "fileCount": 2,
+      "sampleFiles": [
+        "app/events/[slug]/stalls/manage/page.tsx",
+        "components/event-planner/camera-gate-scanner.tsx"
+      ]
+    },
+    {
+      "token": "rounded-none",
+      "count": 3,
+      "fileCount": 3,
+      "sampleFiles": [
+        "components/builder/section-registry.tsx",
+        "components/builder/section-wrapper.tsx",
+        "components/event-planner/event-planner-suite.tsx"
+      ]
+    },
+    {
+      "token": "rounded-tl-xl",
+      "count": 1,
+      "fileCount": 1,
+      "sampleFiles": [
+        "components/event-planner/camera-gate-scanner.tsx"
+      ]
+    },
+    {
+      "token": "rounded-tr-xl",
+      "count": 1,
+      "fileCount": 1,
+      "sampleFiles": [
+        "components/event-planner/camera-gate-scanner.tsx"
+      ]
+    },
+    {
+      "token": "rounded-br-xl",
+      "count": 1,
+      "fileCount": 1,
+      "sampleFiles": [
+        "components/event-planner/camera-gate-scanner.tsx"
+      ]
+    }
+  ],
+  "shadows": [
+    {
+      "token": "shadow-xs",
+      "count": 502,
+      "fileCount": 77,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/crm/customers/page.tsx",
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/checkin/page.tsx",
+        "app/events/[slug]/map/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow-2xs",
+      "count": 348,
+      "fileCount": 56,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/checkin/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow-md",
+      "count": 119,
+      "fileCount": 32,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/checkin/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx",
+        "app/events/[slug]/stalls/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow-sm",
+      "count": 94,
+      "fileCount": 38,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/checkin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/stalls/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow-2xl",
+      "count": 82,
+      "fileCount": 39,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow-xl",
+      "count": 53,
+      "fileCount": 21,
+      "sampleFiles": [
+        "app/events/[slug]/checkin/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx",
+        "app/events/[slug]/tickets/page.tsx",
+        "app/host/new/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow",
+      "count": 42,
+      "fileCount": 11,
+      "sampleFiles": [
+        "app/events/[slug]/tickets/page.tsx",
+        "app/login/page.tsx",
+        "app/page.tsx",
+        "components/banner-studio/banner-studio.tsx",
+        "components/builder/nested-block-renderer.tsx"
+      ]
+    },
+    {
+      "token": "shadow-lg",
+      "count": 25,
+      "fileCount": 16,
+      "sampleFiles": [
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/stalls/page.tsx",
+        "app/events/[slug]/tickets/page.tsx",
+        "app/page.tsx"
+      ]
+    },
+    {
+      "token": "shadow-inner",
+      "count": 6,
+      "fileCount": 5,
+      "sampleFiles": [
+        "app/events/[slug]/stalls/manage/page.tsx",
+        "app/store/[slug]/page.tsx",
+        "components/builder/studio-property-inspector.tsx",
+        "components/cad-floor-planner.tsx",
+        "components/events/event-ticket-tiers.tsx"
+      ]
+    },
+    {
+      "token": "shadow-none",
+      "count": 3,
+      "fileCount": 3,
+      "sampleFiles": [
+        "app/receipts/[id]/page.tsx",
+        "components/event-planner/event-planner-suite.tsx",
+        "components/receipts/receipt-modal.tsx"
+      ]
+    }
+  ],
+  "opacityAndBlur": [
+    {
+      "token": "backdrop-blur-xs",
+      "count": 71,
+      "fileCount": 35,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/page.tsx"
+      ]
+    },
+    {
+      "token": "backdrop-blur-md",
+      "count": 67,
+      "fileCount": 24,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/scan/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx"
+      ]
+    },
+    {
+      "token": "opacity-50",
+      "count": 47,
+      "fileCount": 22,
+      "sampleFiles": [
+        "app/events/[slug]/stalls/page.tsx",
+        "app/events/[slug]/tickets/page.tsx",
+        "app/host/new/page.tsx",
+        "app/host/[slug]/page.tsx",
+        "app/login/page.tsx"
+      ]
+    },
+    {
+      "token": "opacity-75",
+      "count": 17,
+      "fileCount": 8,
+      "sampleFiles": [
+        "app/login/page.tsx",
+        "components/builder/nested-block-renderer.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/section-structure-panel.tsx",
+        "components/builder/studio-customizer.tsx"
+      ]
+    },
+    {
+      "token": "opacity-100",
+      "count": 16,
+      "fileCount": 10,
+      "sampleFiles": [
+        "app/products/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/studio-customizer.tsx",
+        "components/builder/studio-left-panel.tsx",
+        "components/cad-floor-planner.tsx"
+      ]
+    },
+    {
+      "token": "opacity-30",
+      "count": 16,
+      "fileCount": 8,
+      "sampleFiles": [
+        "components/banner-studio/banner-studio.tsx",
+        "components/builder/studio-canvas-toolbar.tsx",
+        "components/builder/studio-customizer.tsx",
+        "components/builder/studio-wizard.tsx",
+        "components/event-planner/layout-canvas-2d.tsx"
+      ]
+    },
+    {
+      "token": "opacity-80",
+      "count": 14,
+      "fileCount": 7,
+      "sampleFiles": [
+        "app/events/[slug]/tickets/page.tsx",
+        "app/host/page.tsx",
+        "components/builder/nested-block-renderer.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/studio-left-panel.tsx"
+      ]
+    },
+    {
+      "token": "opacity-0",
+      "count": 14,
+      "fileCount": 9,
+      "sampleFiles": [
+        "app/products/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/studio-customizer.tsx",
+        "components/builder/studio-left-panel.tsx",
+        "components/cad-floor-planner.tsx"
+      ]
+    },
+    {
+      "token": "opacity-60",
+      "count": 13,
+      "fileCount": 9,
+      "sampleFiles": [
+        "app/marketing/social/page.tsx",
+        "app/pos/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/studio-canvas-toolbar.tsx",
+        "components/builder/studio-customizer.tsx"
+      ]
+    },
+    {
+      "token": "backdrop-blur-sm",
+      "count": 11,
+      "fileCount": 10,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/stalls/page.tsx",
+        "app/sell/page.tsx",
+        "app/shops/[slug]/page.tsx"
+      ]
+    },
+    {
+      "token": "opacity-20",
+      "count": 10,
+      "fileCount": 4,
+      "sampleFiles": [
+        "components/builder/studio-customizer.tsx",
+        "components/builder/studio-left-panel.tsx",
+        "components/builder/studio-property-inspector.tsx",
+        "components/event-planner/public-interactive-map.tsx"
+      ]
+    },
+    {
+      "token": "opacity-90",
+      "count": 9,
+      "fileCount": 2,
+      "sampleFiles": [
+        "components/builder/section-registry.tsx",
+        "components/host-floor-planner.tsx"
+      ]
+    },
+    {
+      "token": "opacity-35",
+      "count": 8,
+      "fileCount": 5,
+      "sampleFiles": [
+        "app/events/[slug]/map/page.tsx",
+        "components/builder/studio-customizer.tsx",
+        "components/builder/studio-left-panel.tsx",
+        "components/cad-floor-planner.tsx",
+        "components/event-planner/public-interactive-map.tsx"
+      ]
+    },
+    {
+      "token": "opacity-70",
+      "count": 8,
+      "fileCount": 5,
+      "sampleFiles": [
+        "app/events/[slug]/stalls/page.tsx",
+        "components/banner-studio/banner-studio.tsx",
+        "components/builder/section-registry.tsx",
+        "components/event-planner/public-interactive-map.tsx",
+        "components/products/product-customer-view-modal.tsx"
+      ]
+    },
+    {
+      "token": "opacity-85",
+      "count": 6,
+      "fileCount": 4,
+      "sampleFiles": [
+        "app/sell/page.tsx",
+        "app/shops/[slug]/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/event-planner/public-interactive-map.tsx"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "token": "transition",
+      "count": 1095,
+      "fileCount": 82,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/catalogue/[slug]/page.tsx",
+        "app/crm/customers/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/admin/page.tsx"
+      ]
+    },
+    {
+      "token": "transition-all",
+      "count": 59,
+      "fileCount": 28,
+      "sampleFiles": [
+        "app/events/[slug]/checkin/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/scan/page.tsx",
+        "app/host/[slug]/page.tsx",
+        "app/marketplace/page.tsx"
+      ]
+    },
+    {
+      "token": "animate-pulse",
+      "count": 41,
+      "fileCount": 30,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/scan/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx"
+      ]
+    },
+    {
+      "token": "duration-200",
+      "count": 38,
+      "fileCount": 16,
+      "sampleFiles": [
+        "app/events/[slug]/page.tsx",
+        "app/events/[slug]/tickets/page.tsx",
+        "app/page.tsx",
+        "components/banner-studio/banner-studio.tsx",
+        "components/builder/nested-block-renderer.tsx"
+      ]
+    },
+    {
+      "token": "duration-300",
+      "count": 36,
+      "fileCount": 16,
+      "sampleFiles": [
+        "app/events/[slug]/scan/page.tsx",
+        "app/marketplace/page.tsx",
+        "app/page.tsx",
+        "app/products/page.tsx",
+        "app/sell/page.tsx"
+      ]
+    },
+    {
+      "token": "transition-transform",
+      "count": 29,
+      "fileCount": 13,
+      "sampleFiles": [
+        "app/events/[slug]/page.tsx",
+        "app/host/page.tsx",
+        "app/login/page.tsx",
+        "app/marketplace/page.tsx",
+        "app/page.tsx"
+      ]
+    },
+    {
+      "token": "animate-in",
+      "count": 18,
+      "fileCount": 13,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/events/[slug]/stalls/page.tsx",
+        "app/events/[slug]/tickets/page.tsx",
+        "app/finance/page.tsx"
+      ]
+    },
+    {
+      "token": "transition-colors",
+      "count": 17,
+      "fileCount": 8,
+      "sampleFiles": [
+        "app/login/page.tsx",
+        "app/page.tsx",
+        "app/products/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/studio-property-inspector.tsx"
+      ]
+    },
+    {
+      "token": "duration-150",
+      "count": 15,
+      "fileCount": 12,
+      "sampleFiles": [
+        "app/admin/page.tsx",
+        "app/crm/leads/page.tsx",
+        "app/finance/page.tsx",
+        "app/inventory/page.tsx",
+        "app/page.tsx"
+      ]
+    },
+    {
+      "token": "animate-fade-in",
+      "count": 14,
+      "fileCount": 9,
+      "sampleFiles": [
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/section-wrapper.tsx",
+        "components/builder/studio-canvas-toolbar.tsx"
+      ]
+    },
+    {
+      "token": "ease-in-out",
+      "count": 14,
+      "fileCount": 4,
+      "sampleFiles": [
+        "components/builder/section-registry.tsx",
+        "components/builder/studio-property-inspector.tsx",
+        "components/layouts/dashboard-layout.tsx",
+        "components/site-builder.tsx"
+      ]
+    },
+    {
+      "token": "animate-spin",
+      "count": 13,
+      "fileCount": 11,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/scan/page.tsx",
+        "app/events/[slug]/stalls/manage/page.tsx",
+        "app/events/[slug]/stalls/page.tsx"
+      ]
+    },
+    {
+      "token": "transition-opacity",
+      "count": 9,
+      "fileCount": 9,
+      "sampleFiles": [
+        "app/products/page.tsx",
+        "app/shops/[slug]/page.tsx",
+        "components/builder/section-registry.tsx",
+        "components/builder/section-wrapper.tsx",
+        "components/event-planner/camera-gate-scanner.tsx"
+      ]
+    },
+    {
+      "token": "animate-ping",
+      "count": 8,
+      "fileCount": 8,
+      "sampleFiles": [
+        "app/events/[slug]/admin/page.tsx",
+        "app/events/[slug]/map/page.tsx",
+        "app/events/[slug]/stalls/page.tsx",
+        "app/page.tsx",
+        "components/builder/section-registry.tsx"
+      ]
+    },
+    {
+      "token": "duration-500",
+      "count": 7,
+      "fileCount": 4,
+      "sampleFiles": [
+        "app/host/page.tsx",
+        "app/page.tsx",
+        "components/event-card.tsx",
+        "components/products/product-customer-view-modal.tsx"
+      ]
+    },
+    {
+      "token": "ease-out",
+      "count": 6,
+      "fileCount": 3,
+      "sampleFiles": [
+        "app/page.tsx",
+        "components/event-card.tsx",
+        "components/events/bms-hero-carousel.tsx"
+      ]
+    },
+    {
+      "token": "transition-shadow",
+      "count": 3,
+      "fileCount": 3,
+      "sampleFiles": [
+        "components/banner-studio/banner-studio.tsx",
+        "components/builder/nested-block-renderer.tsx",
+        "components/builder/section-wrapper.tsx"
+      ]
+    },
+    {
+      "token": "animate-slide-in",
+      "count": 3,
+      "fileCount": 1,
+      "sampleFiles": [
+        "components/builder/section-wrapper.tsx"
+      ]
+    },
+    {
+      "token": "animate-bounce",
+      "count": 2,
+      "fileCount": 1,
+      "sampleFiles": [
+        "app/events/[slug]/map/page.tsx"
+      ]
+    },
+    {
+      "token": "duration-700",
+      "count": 2,
+      "fileCount": 2,
+      "sampleFiles": [
+        "components/builder/section-registry.tsx",
+        "components/events/bms-hero-carousel.tsx"
+      ]
+    },
+    {
+      "token": "animate-fade-up",
+      "count": 2,
+      "fileCount": 2,
+      "sampleFiles": [
+        "components/builder/section-wrapper.tsx",
+        "components/builder/studio-customizer.tsx"
+      ]
+    },
+    {
+      "token": "animate-slide-up",
+      "count": 1,
+      "fileCount": 1,
+      "sampleFiles": [
+        "app/events/[slug]/map/page.tsx"
+      ]
+    }
+  ],
+  "brandAssets": {
+    "logoComponents": [
+      "components/brand-logo.tsx (DoorwayGMark, TicketGateMark, BrandLogo)",
+      "components/gate-mark.tsx (GateMark - orphaned)"
+    ],
+    "favicon": "app/icon.svg (40x40 DoorwayGMark SVG) + app/favicon.ico",
+    "publicMediaCount": 5,
+    "nextImageUsageFiles": 0,
+    "rawHtmlImgTags": 62
+  }
+}
